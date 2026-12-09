@@ -18,9 +18,9 @@
 
 ### Шаг 2. Добавление самих правил
 
-1. добавляем правила: ip/firewall/filter/add action=accept chain=forward protocol=tcp dst-address=!172.26.101.106 - правило №1
+1. добавляем правила: ip/firewall/filter/add action=accept chain=forward protocol=tcp dst-address=!172.26.101.106 - правило №1 (разреши всем кроме адреса 172.26.101.106)
 
-2. добавляем правило, которое будет дропать соединение: ip/firewall/filter/add action=drop chain=forward protocol=tcp
+2. добавляем правило, которое будет дропать соединение: ip/firewall/filter/add action=drop chain=forward protocol=tcp - правило №2 (дропай все что совпало с правилом выше)
 
 ![правило фаерволла](firewall1.png)
 
